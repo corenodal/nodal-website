@@ -29,7 +29,7 @@ export const homeHero: HeroCopy = {
 export const homeSolution: SolutionCopy = {
   heading: 'From the session to a draft you review.',
   body: 'From the moment your patient agrees to recording to the moment you save the note, Nousna is designed to take care of the drafting, so your attention can stay with the conversation.',
-  link: { label: 'Explore the product', to: '/product' },
+  link: { label: 'Explore the features', to: '/features' },
   session: { label: 'Session', status: 'Recording after patient agreement' },
   notes: { label: 'Draft note', badge: 'For review' },
   tasks: {

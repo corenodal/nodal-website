@@ -10,6 +10,7 @@ export type FeaturesHeroCopy = {
   sub: string;
   cta: { label: string; to: string };
   trust: ReactNode;
+  visual?: ReactNode;
 };
 
 const usCopy: FeaturesHeroCopy = {
@@ -82,6 +83,12 @@ export const FeaturesHero = ({ isLoading = false, copy = usCopy }: { isLoading?:
         <p className="fh-cta mt-8 text-xs text-nousna-graphite-soft font-light tracking-wide" style={{ opacity: 0, transform: 'translateY(20px)' }}>
           {copy.trust}
         </p>
+
+        {copy.visual && (
+          <div className="fh-cta mt-16" style={{ opacity: 0, transform: 'translateY(20px)' }}>
+            {copy.visual}
+          </div>
+        )}
       </div>
     </section>
   );

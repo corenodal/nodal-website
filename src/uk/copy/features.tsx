@@ -5,6 +5,7 @@ import type { FeatureRow } from '../../sections/FeatureDetails';
 import type { PracticeTypesCopy } from '../../sections/PracticeTypes';
 import type { TrustVerifyCopy } from '../../sections/TrustVerify';
 import { TemplateMock, LetterMock, CompiledNotesMock, AssistantMock } from '../sections/Mocks';
+import { AppMock } from '../sections/AppMock';
 import { ukBadges } from './home';
 
 export const featuresHero: FeaturesHeroCopy = {
@@ -12,6 +13,7 @@ export const featuresHero: FeaturesHeroCopy = {
   sub: 'Nousna is intended to transcribe a session, summarise what was discussed, and draft notes, letters and summaries for you to review and edit.',
   cta: { label: 'Read the intended purpose', to: '/intended-purpose' },
   trust: <TrustLine items={ukBadges.slice(0, 3)} />,
+  visual: <AppMock />,
 };
 
 export const featureRows: FeatureRow[] = [
