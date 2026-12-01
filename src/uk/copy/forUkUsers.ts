@@ -5,7 +5,6 @@ export type Status = 'live' | 'in-progress' | 'planned';
 
 export const pageLinks = [
   { id: 'what', label: 'What this is' },
-  { id: 'eligibility', label: 'Who can take part' },
   { id: 'design', label: 'How the evaluation is designed' },
   { id: 'ledger', label: 'Where our UK work has got to' },
   { id: 'agreements', label: 'What you would be agreeing to' },
@@ -14,7 +13,7 @@ export const pageLinks = [
 export const hero = {
   eyebrow: 'For UK users',
   lines: ['What taking part', 'actually involves.'],
-  lead: 'This page is for practices considering the evaluation, and for the advisers they ask to look at it. It covers who is eligible, what you would be agreeing to, what we ask of you in return, and a ledger of which parts of our UK compliance work are finished and which are not.',
+  lead: 'This page is for practices considering the evaluation, and for the advisers they ask to look at it. It covers what you would be agreeing to, what we ask of you in return, and a ledger of which parts of our UK compliance work are finished and which are not.',
 };
 
 export const whatThisIs = {
@@ -27,14 +26,6 @@ export const whatThisIs = {
     'Nousna is intended to transcribe, summarise and draft. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
   ],
 };
-
-export const eligibility = [
-  { who: 'Independent practices in England, Scotland or Wales', eligible: true, note: 'This is who the evaluation is designed for.' },
-  { who: 'NHS organisations', eligible: false, note: 'The NHS assurance route (DTAC, the Data Security and Protection Toolkit, Cyber Essentials Plus and the clinical safety standards that accompany them) is work we have not yet begun, and we are unable to take an NHS organisation into an evaluation without it.' },
-  { who: 'Practices in Northern Ireland', eligible: false, note: 'Northern Ireland is a separate regulatory market under the Windsor Framework, applying EU rules rather than the Great Britain regime. Our assessment currently covers Great Britain.' },
-  { who: 'Practices seeing patients under 18', eligible: false, note: 'The evaluation and its patient materials are designed around adults.' },
-  { who: 'Sessions with patients who may lack capacity', eligible: false, note: 'Where a patient may not be able to understand what recording involves, we ask that you do not record. Capacity can fluctuate, so this is a judgement on the day rather than once at the outset.' },
-];
 
 export const design = {
   heading: 'Roles, data and the limits we work within.',

@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { type } from '../../../styles/typography';
-import { whatThisIs, eligibility } from '../../copy/forUkUsers';
+import { whatThisIs } from '../../copy/forUkUsers';
 
 export const WhatThisIs = () => (
-  <section id="what" className="px-6 md:px-24 relative z-10">
+  <section id="what" className="px-6 md:px-24 pb-24 md:pb-32 relative z-10">
     <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
       <div className="reveal">
         <h2 className={`${type.heading} font-semibold text-nousna-blue leading-tight mb-6`}>{whatThisIs.heading}</h2>
@@ -21,29 +21,6 @@ export const WhatThisIs = () => (
           Read the full statement
           <ArrowRight className="w-4 h-4" />
         </Link>
-      </div>
-    </div>
-  </section>
-);
-
-export const Eligibility = () => (
-  <section id="eligibility" className="px-6 md:px-24 py-24 md:py-32 relative z-10">
-    <div className="max-w-6xl mx-auto">
-      <h2 className={`reveal ${type.heading} font-semibold text-nousna-blue leading-tight mb-10`}>Who can take part, and who cannot.</h2>
-      <div className="border-t border-slate-200">
-        {eligibility.map((row) => (
-          <div key={row.who} className="reveal grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-8 py-6 border-b border-slate-200">
-            <p className={`md:col-span-5 ${type.body} font-semibold text-nousna-blue`}>{row.who}</p>
-            <div className="md:col-span-7">
-              <span className={`inline-block text-xs font-semibold px-2.5 py-1 rounded-full mb-2 ${
-                row.eligible ? 'bg-nousna-green/10 text-nousna-green' : 'bg-slate-100 text-nousna-graphite'
-              }`}>
-                {row.eligible ? 'Eligible' : 'Not eligible'}
-              </span>
-              <p className={`${type.content} text-nousna-graphite font-light leading-relaxed`}>{row.note}</p>
-            </div>
-          </div>
-        ))}
       </div>
     </div>
   </section>
