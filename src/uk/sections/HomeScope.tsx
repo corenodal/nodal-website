@@ -20,7 +20,6 @@ export const HomeScope = () => (
       </div>
 
       <div className="lg:order-1 bg-nousna-white rounded-2xl border border-slate-100 p-6 md:p-10 shadow-sm">
-        <h3 className={`${type.ui} font-semibold text-nousna-graphite-soft pb-2`}>{copy.itemsTitle}</h3>
         {copy.items.map((item) => (
           <div key={item.label} className="flex items-center gap-4 py-4 border-b border-slate-100">
             <div className="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-nousna-green/10 text-nousna-green">

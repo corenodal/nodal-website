@@ -46,7 +46,6 @@ export const homeStory: StoryCopy = {
 export const homeScope = {
   heading: 'What Nousna does',
   lead: 'Nousna is intended to transcribe, summarise and draft. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
-  itemsTitle: 'What it does',
   items: [
     { icon: FileText, label: 'Transcribes the session for you to check' },
     { icon: AlignLeft, label: 'Summarises what was discussed' },
