@@ -1,9 +1,9 @@
-import { FileText, LayoutTemplate, PenLine, Mail, Download, Layers, Search, Ban, MessageCircle, UserCheck, FileSignature, MapPin, Lock, ListChecks } from 'lucide-react';
+import { FileText, LayoutTemplate, PenLine, Mail, Download, Layers, Search, Ban, MessageCircle, UserCheck, FileSignature, MapPin, Lock, ListChecks, Trash2 } from 'lucide-react';
 import { TrustLine } from '../../components/TrustLine';
 import type { FeaturesHeroCopy } from '../../sections/FeaturesHero';
 import type { FeatureRow } from '../../sections/FeatureDetails';
 import type { PracticeTypesCopy } from '../../sections/PracticeTypes';
-import type { TrustVerifyCopy } from '../../sections/TrustVerify';
+import type { SplitListCopy } from '../sections/SplitList';
 import { TemplateMock, LetterMock, CompiledNotesMock, AssistantMock } from '../sections/Mocks';
 import { AppMock } from '../sections/AppMock';
 import { ukBadges } from './home';
@@ -75,30 +75,22 @@ export const practiceTypes: PracticeTypesCopy = {
   heading: 'Designed for independent practices.',
   lead: 'The evaluation is open to independent health practitioners in England, Scotland and Wales.',
   practices: [
-    { title: 'Solo practice', points: ['Draft notes from the session, ready for your review', 'Your templates and your note structure', 'Past notes compiled, so you can find what you wrote'] },
+    { title: 'Solo practice', points: ['Set your preferences once: detail, spelling, date format and layout', 'Record after patient agreement, or add typed notes', 'Named privacy and clinical safety contacts you can reach directly'] },
     { title: 'Small group practice', points: ['Consistent note formats across your team', 'Each clinician reviews and edits their own notes', 'Your practice remains the data controller'] },
-    { title: 'Private psychiatry', points: ['Structured templates with the fields you choose', 'Session summaries drafted for your review', 'Letters drafted for your review'] },
+    { title: 'Private psychiatry', points: ['Start from Initial Assessment or Follow-up Review templates', 'Letters to GPs drafted for your review', 'Collate notes from several sessions into one document, for example for a referral letter'] },
   ],
 };
 
-export const featuresDesign: TrustVerifyCopy = {
-  heading: 'How Nousna is designed.',
-  lead: 'We describe our technical arrangements rather than offer an assurance of outcome.',
-  leftTitle: 'How data is handled',
-  rightTitle: 'How drafts are made',
-  left: [
+export const featuresData: SplitListCopy = {
+  heading: 'How your data is handled',
+  lead: 'Your practice remains the data controller and Nousna acts as your processor. UK session data is stored and processed in the UK.',
+  items: [
     { icon: FileSignature, label: 'UK GDPR Article 28 processor terms' },
     { icon: MapPin, label: 'Data stored and processed in the UK' },
     { icon: Lock, label: 'Encrypted in transit and at rest' },
-    { icon: UserCheck, label: 'You review and edit every output' },
+    { icon: Trash2, label: 'Audio deleted once the note is drafted' },
     { icon: Ban, label: 'Patient data is not used to train Nousna’s AI models' },
   ],
-  right: [
-    { icon: FileText, label: 'Drafts drawn only from the session' },
-    { icon: LayoutTemplate, label: 'Your own templates' },
-    { icon: PenLine, label: 'Edit every draft before you use it' },
-    { icon: Layers, label: 'Past notes compiled in one place' },
-    { icon: ListChecks, label: 'Actions listed only when stated in the session' },
-  ],
+  note: 'We describe our technical arrangements rather than offer an assurance of outcome.',
   link: { label: 'See what taking part involves', to: '/for-uk-users' },
 };
