@@ -1,9 +1,8 @@
-import { FileText, AlignLeft, PenLine, ListChecks, Layers, Ban, Mic } from 'lucide-react';
+import { FileText, AlignLeft, PenLine, ListChecks, Layers, Mic } from 'lucide-react';
 import { TrustLine } from '../../components/TrustLine';
 import type { HeroCopy } from '../../sections/Hero';
 import type { SolutionCopy } from '../../sections/SolutionSection';
 import type { StoryCopy } from '../../sections/StorySection';
-import type { TrustVerifyCopy } from '../../sections/TrustVerify';
 
 export const ukBadges = [
   'UK GDPR Article 28 processor terms',
@@ -44,25 +43,17 @@ export const homeStory: StoryCopy = {
   steps: ukSessionSteps,
 };
 
-export const homeScope: TrustVerifyCopy = {
-  heading: 'What Nousna does, and what it does not.',
-  lead: 'Nousna is intended to transcribe, summarise and draft. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
-  leftTitle: 'What it does',
-  rightTitle: 'What it does not do',
-  left: [
-    { icon: FileText, label: 'Transcribes the session for you to check' },
-    { icon: AlignLeft, label: 'Summarises what was discussed' },
-    { icon: PenLine, label: 'Drafts notes, letters and summaries' },
-    { icon: ListChecks, label: 'Lists actions stated in the session' },
-    { icon: Layers, label: 'Compiles your past notes in one place' },
+export const homeScope = {
+  heading: 'Everything Nousna writes comes from your session and the documents you give it.',
+  lead: 'It transcribes, summarises and drafts. You review and edit everything it produces, and nothing is sent or filed without you.',
+  items: [
+    { icon: FileText, title: 'Transcript', detail: 'The full session, for you to check' },
+    { icon: AlignLeft, title: 'Summary', detail: 'What was discussed in the session' },
+    { icon: PenLine, title: 'Drafts', detail: 'Notes, letters and summaries' },
+    { icon: ListChecks, title: 'Actions', detail: 'Follow-ups stated in the session' },
+    { icon: Layers, title: 'Your notes', detail: 'Past notes, organised in one place' },
   ],
-  right: [
-    { icon: Ban, label: 'Suggest a diagnosis or treatment' },
-    { icon: Ban, label: 'Suggest follow-up intervals' },
-    { icon: Ban, label: 'Score, triage or assess risk' },
-    { icon: Ban, label: 'Interpret themes across sessions' },
-    { icon: Ban, label: 'Send or file anything without you' },
-  ],
+  boundary: 'It doesn’t diagnose, suggest treatment or assess risk.',
   link: { label: 'Read the intended purpose', to: '/intended-purpose' },
 };
 
