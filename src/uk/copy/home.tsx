@@ -16,7 +16,7 @@ export const ukSessionSteps = [
   { title: 'Agree.', icon: Mic, description: 'Recording begins only after your patient has agreed, and the software records who agreed, to what and when.' },
   { title: 'Draft.', description: 'A draft note is prepared in your chosen format, drawn only from what was said in the session.' },
   { title: 'Review.', icon: PenLine, description: 'You review and edit every draft before you use it.' },
-  { title: 'Find.', description: 'Your past notes are compiled in one place, organised and queryable, so you can find what you wrote.' },
+  { title: 'Find.', description: 'Your past notes are compiled in one place, organised and accessible, so you can find what you wrote.' },
 ];
 
 export const homeHero: HeroCopy = {
