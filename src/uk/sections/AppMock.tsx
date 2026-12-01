@@ -3,11 +3,11 @@ import { Home, Users, FileText, MessageSquarePlus, Settings, Layers, Mic } from 
 import { type } from '../../styles/typography';
 
 const transcript = [
-  { who: 'Therapist', text: 'How has the week been since we last met?' },
+  { who: 'Clinician', text: 'How has the week been since we last met?' },
   { who: 'Patient', text: 'Better at work. Still waking around four most nights.' },
-  { who: 'Therapist', text: 'You mentioned trying the wind-down routine.' },
+  { who: 'Clinician', text: 'You mentioned trying the wind-down routine.' },
   { who: 'Patient', text: 'I did it three nights. I’ll keep a sleep diary this week.' },
-  { who: 'Therapist', text: 'I’ll send the letter we discussed to your GP.' },
+  { who: 'Clinician', text: 'I’ll send the letter we discussed to your GP.' },
 ];
 
 const HeaderButton = ({ icon, label, primary = false }: { icon: ReactNode; label: string; primary?: boolean }) => (
