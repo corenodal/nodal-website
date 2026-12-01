@@ -3,7 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import { type } from '../../styles/typography';
 import { homeEvaluation as copy } from '../copy/home';
 
-export const EvaluationCTA = () => (
+export const EvaluationCTA = ({ showLink = true }: { showLink?: boolean }) => (
   <section className="px-6 md:px-24 py-20 md:py-28 bg-nousna-green/[0.06] border-t border-nousna-green/15 relative z-10">
     <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-20 items-center">
       <div>
@@ -27,13 +27,15 @@ export const EvaluationCTA = () => (
         >
           {copy.card.cta.label}
         </Link>
-        <Link
-          to={copy.card.link.to}
-          className={`mt-5 inline-flex items-center gap-2 text-nousna-green font-semibold ${type.content} hover:gap-3 transition-all`}
-        >
-          {copy.card.link.label}
-          <ArrowRight className="w-4 h-4" />
-        </Link>
+        {showLink && (
+          <Link
+            to={copy.card.link.to}
+            className={`mt-5 inline-flex items-center gap-2 text-nousna-green font-semibold ${type.content} hover:gap-3 transition-all`}
+          >
+            {copy.card.link.label}
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        )}
       </aside>
     </div>
   </section>

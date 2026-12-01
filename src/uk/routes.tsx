@@ -1,6 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { Home } from './pages/Home';
-import { Product } from './pages/Product';
 import { Features } from './pages/Features';
 import { About } from './pages/About';
 import { Contact } from './pages/Contact';
@@ -16,7 +15,7 @@ export const UKRoutes = ({ isLoading }: { isLoading: boolean }) => (
   <Routes>
     <Route path="/" element={<Home isLoading={isLoading} />} />
     <Route path="/features" element={<Features isLoading={isLoading} />} />
-    <Route path="/product" element={<Product isLoading={isLoading} />} />
+    <Route path="/product" element={<Navigate to="/features" replace />} />
     <Route path="/about" element={<About isLoading={isLoading} />} />
     <Route path="/contact" element={<Contact isLoading={isLoading} />} />
     <Route path="/demo-videos" element={<DemoVideos features={ukDemoFeatures} />} />

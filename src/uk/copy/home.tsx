@@ -3,6 +3,7 @@ import { TrustLine } from '../../components/TrustLine';
 import type { HeroCopy } from '../../sections/Hero';
 import type { SolutionCopy } from '../../sections/SolutionSection';
 import type { StoryCopy } from '../../sections/StorySection';
+import type { SplitListCopy } from '../sections/SplitList';
 
 export const ukBadges = [
   'UK GDPR Article 28 processor terms',
@@ -27,9 +28,9 @@ export const homeHero: HeroCopy = {
 };
 
 export const homeSolution: SolutionCopy = {
-  heading: 'From the session to a draft you review.',
+  heading: 'Nousna drafts the note while you stay with your patient.',
   body: 'From the moment your patient agrees to recording to the moment you save the note, Nousna is designed to take care of the drafting, so your attention can stay with the conversation.',
-  link: { label: 'Explore the product', to: '/product' },
+  link: { label: 'Explore the features', to: '/features' },
   session: { label: 'Session', status: 'Recording after patient agreement' },
   notes: { label: 'Draft note', badge: 'For review' },
   tasks: {
@@ -43,7 +44,7 @@ export const homeStory: StoryCopy = {
   steps: ukSessionSteps,
 };
 
-export const homeScope = {
+export const homeScope: SplitListCopy = {
   heading: 'What Nousna does',
   lead: 'Nousna is intended to transcribe, summarise and draft. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
   items: [
@@ -53,7 +54,7 @@ export const homeScope = {
     { icon: ListChecks, label: 'Lists actions stated in the session' },
     { icon: Layers, label: 'Compiles your past notes in one place' },
   ],
-  boundary: 'It doesn’t diagnose, suggest treatment or assess risk.',
+  note: 'It doesn’t diagnose, suggest treatment or assess risk.',
   link: { label: 'Read the intended purpose', to: '/intended-purpose' },
 };
 

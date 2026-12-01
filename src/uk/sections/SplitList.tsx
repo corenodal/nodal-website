@@ -1,15 +1,23 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { type } from '../../styles/typography';
-import { homeScope as copy } from '../copy/home';
 
-export const HomeScope = () => (
+export type SplitListCopy = {
+  heading: string;
+  lead: string;
+  items: { icon: LucideIcon; label: string }[];
+  note: string;
+  link: { label: string; to: string };
+};
+
+export const SplitList = ({ copy }: { copy: SplitListCopy }) => (
   <section className="py-24 md:py-32 px-6 md:px-24 relative z-10">
     <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
       <div className="lg:order-2">
         <h2 className={`${type.heading} font-semibold text-nousna-blue leading-tight mb-5`}>{copy.heading}</h2>
         <p className={`${type.body} text-nousna-graphite font-light leading-relaxed mb-8 max-w-xl`}>{copy.lead}</p>
-        <p className={`${type.content} text-nousna-graphite mb-3`}>{copy.boundary}</p>
+        <p className={`${type.content} text-nousna-graphite mb-3`}>{copy.note}</p>
         <Link
           to={copy.link.to}
           className={`inline-flex items-center gap-2 text-nousna-green font-semibold ${type.body} hover:gap-3 transition-all`}

@@ -1,22 +1,19 @@
 import { ukInfo } from './placeholders';
 
 export type Detail = { lead: string; rest: string };
-export type Status = 'in-place' | 'planned' | 'not-started';
+export type Status = 'live' | 'in-progress' | 'planned';
 
 export const pageLinks = [
   { id: 'what', label: 'What this is' },
-  { id: 'eligibility', label: 'Who can take part' },
   { id: 'design', label: 'How the evaluation is designed' },
   { id: 'ledger', label: 'Where our UK work has got to' },
-  { id: 'transfer', label: 'Transfer paperwork' },
   { id: 'agreements', label: 'What you would be agreeing to' },
-  { id: 'in-writing', label: 'What we put in writing' },
 ];
 
 export const hero = {
   eyebrow: 'For UK users',
   lines: ['What taking part', 'actually involves.'],
-  lead: 'This page is for practices considering the evaluation, and for the advisers they ask to look at it. It covers who is eligible, what you would be agreeing to, what we ask of you in return, and a ledger of which parts of our UK compliance work are finished and which are not.',
+  lead: 'This page is for practices considering the evaluation, and for the advisers they ask to look at it. It covers what you would be agreeing to, what we ask of you in return, and a ledger of which parts of our UK compliance work are finished and which are not.',
 };
 
 export const whatThisIs = {
@@ -26,18 +23,9 @@ export const whatThisIs = {
     'It is an evaluation of software. We are not testing a clinical intervention, not allocating patients to anything, and not collecting patient data to answer a research question of our own.',
   ],
   purpose: [
-    'Nousna is intended to transcribe a session, summarise what was discussed in it, and draft documentation (notes, letters and summaries) for a clinician to review and edit. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
-    'Everything Nousna produces is drawn from what was said in the session or from documents you give it. It does not add clinical suggestions, recommendations or other information beyond that.',
+    'Nousna is intended to transcribe, summarise and draft. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
   ],
 };
-
-export const eligibility = [
-  { who: 'Independent practices in England, Scotland or Wales', eligible: true, note: 'This is who the evaluation is designed for.' },
-  { who: 'NHS organisations', eligible: false, note: 'The NHS assurance route (DTAC, the Data Security and Protection Toolkit, Cyber Essentials Plus and the clinical safety standards that accompany them) is a work in progress, and we are unable to take an NHS organisation into an evaluation without it.' },
-  { who: 'Practices in Northern Ireland', eligible: false, note: 'Northern Ireland is a separate regulatory market under the Windsor Framework, applying EU rules rather than the Great Britain regime. Our assessment currently covers Great Britain.' },
-  { who: 'Practices seeing patients under 18', eligible: false, note: 'The evaluation and its patient materials are designed around adults.' },
-  { who: 'Sessions with patients who may lack capacity', eligible: false, note: 'Where a patient may not be able to understand what recording involves, we ask that you do not record. Capacity can fluctuate, so this is a judgement on the day rather than once at the outset.' },
-];
 
 export const design = {
   heading: 'Roles, data and the limits we work within.',
@@ -58,7 +46,8 @@ export const design = {
       details: [
         { lead: 'Region configuration.', rest: 'Storage, processing and model inference for UK practices are pinned to UK regions.' },
         { lead: 'Access design.', rest: 'Access to UK data is governed by role-based controls intended to keep it within the UK administration boundary, and changes to records are timestamped.' },
-        { lead: 'Transfer paperwork all the same.', rest: 'Nodal, Inc. is incorporated outside the UK, so we also put an International Data Transfer Agreement and a transfer risk assessment in place, rather than rely on data residency alone.' },
+        { lead: 'Transfer paperwork all the same.', rest: 'The Information Commissioner’s test for a restricted transfer turns on whether the organisation receiving the data is a separate legal entity outside the UK, not on where it keeps its servers. Nodal, Inc. is incorporated in the United States, so we also put an International Data Transfer Agreement and a transfer risk assessment in place, rather than rely on data residency alone.' },
+        { lead: 'No claims about US law.', rest: 'As a US company we are subject to US law. We do not permit access to UK data from outside the UK and have engineered against it, but we will not tell you that no foreign authority could ever compel production of data we control. We will tell you before disclosing anything in response to legal process unless we are prohibited from doing so, challenge anything that looks overbroad, and disclose only the minimum required by law.' },
         { lead: 'Sub-processors.', rest: 'We publish the list of who handles what and where, and we tell you in advance of a material change.' },
       ],
     },
@@ -121,33 +110,21 @@ export const design = {
 export const ledger = {
   heading: 'Where our UK work has got to',
   sub: 'Some of this is finished. Some of it is a work in progress.',
-  note: `This reflects our position as at ${ukInfo.publicationDate} and is updated as items close. Items marked planned, in progress or not started are not in place, and nothing elsewhere on this site should be read as saying they are.`,
+  note: `This reflects our position as at ${ukInfo.publicationDate} and is updated as items close. Items marked in progress or planned are not in place, and nothing elsewhere on this site should be read as saying they are.`,
   items: [
-    { status: 'in-place' as Status, title: 'Role and contract structure', desc: 'Article 28 processor terms are drafted for signature with each practice before any patient information is processed.' },
-    { status: 'in-place' as Status, title: 'Transfer paperwork', desc: 'An International Data Transfer Agreement and a transfer risk assessment are prepared, as a backstop to UK data residency.' },
-    { status: 'in-place' as Status, title: 'UK data residency', desc: 'UK session data is held in UK infrastructure, and the model endpoint used to draft text is configured to a UK region.' },
-    { status: 'in-place' as Status, title: 'Intended-purpose statement', desc: 'The UK feature set is scoped to match it, with a written classification assessment behind it.' },
-    { status: 'in-place' as Status, title: 'Clinician review', desc: 'Every output is presented as an editable draft for the clinician to review before use.' },
-    { status: 'in-place' as Status, title: 'Patient-facing materials', desc: 'A short notice and a fuller notice for you to give patients, plus an agreement step built into the product.' },
-    { status: 'planned' as Status, title: 'ICO registration', desc: 'Our registration and data protection fee are being completed before the evaluation begins.' },
-    { status: 'planned' as Status, title: 'Data protection impact assessment', desc: 'A DPIA covering this evaluation is being finalised, and will be available to participating practices.' },
-    { status: 'planned' as Status, title: 'UK representative', desc: 'Our representative under Article 27 UK GDPR is being appointed and will be named in the footer of every page here.' },
-    { status: 'not-started' as Status, title: 'Independent security assessment', desc: 'We have not completed an independent third-party security assessment, and hold no security certification. We would rather say so than imply one exists.' },
-    { status: 'not-started' as Status, title: 'NHS assurance route', desc: 'DTAC, the Data Security and Protection Toolkit and Cyber Essentials Plus have not been begun. This is why Nousna is not available to NHS organisations.' },
-    { status: 'not-started' as Status, title: 'Northern Ireland assessment', desc: 'No assessment has been made for the Northern Ireland market, which applies different rules. Practices there are out of scope.' },
+    { status: 'live' as Status, title: 'Role and contract structure', desc: 'Article 28 processor terms are drafted for signature with each practice before any patient information is processed.' },
+    { status: 'live' as Status, title: 'Transfer paperwork', desc: 'An International Data Transfer Agreement and a transfer risk assessment are prepared, as a backstop to UK data residency.' },
+    { status: 'live' as Status, title: 'UK data residency', desc: 'UK session data is held in UK infrastructure, and the model endpoint used to draft text is configured to a UK region.' },
+    { status: 'live' as Status, title: 'Intended-purpose statement', desc: 'The UK feature set is scoped to match it, with a written classification assessment behind it.' },
+    { status: 'live' as Status, title: 'Clinician review', desc: 'Every output is presented as an editable draft for the clinician to review before use.' },
+    { status: 'live' as Status, title: 'Patient-facing materials', desc: 'A short notice and a fuller notice for you to give patients, plus an agreement step built into the product.' },
+    { status: 'in-progress' as Status, title: 'ICO registration', desc: 'Our registration and data protection fee are being completed before the evaluation begins.' },
+    { status: 'in-progress' as Status, title: 'Data protection impact assessment', desc: 'A DPIA covering this evaluation is being finalised, and will be available to participating practices.' },
+    { status: 'in-progress' as Status, title: 'UK representative', desc: 'Our representative under Article 27 UK GDPR is being appointed and will be named in our privacy notice.' },
+    { status: 'planned' as Status, title: 'Independent security assessment', desc: 'We have not completed an independent third-party security assessment, and hold no security certification. We would rather say so than imply one exists.' },
+    { status: 'planned' as Status, title: 'NHS assurance route', desc: 'DTAC, the Data Security and Protection Toolkit and Cyber Essentials Plus have not been begun. This is why Nousna is not available to NHS organisations.' },
+    { status: 'planned' as Status, title: 'Northern Ireland assessment', desc: 'No assessment has been made for the Northern Ireland market, which applies different rules. Practices there are out of scope.' },
   ],
-};
-
-export const transfer = {
-  heading: 'Why we do the transfer paperwork even though data stays in the UK',
-  paragraphs: [
-    'UK session data is stored and processed in the United Kingdom, model inference runs on a UK-region endpoint, and access is restricted to personnel here. The Information Commissioner’s test for a restricted transfer turns on whether the organisation receiving the data is a separate legal entity located outside the UK, not on where that organisation keeps its servers. Nodal, Inc. is incorporated in the United States. On the face of that test, your disclosure to us engages the rules whatever our hosting arrangements are.',
-    'So we do both. Data residency is the substance of the protection. The International Data Transfer Agreement and the transfer risk assessment are the paperwork that means the question does not have to be argued.',
-  ],
-  noClaims: {
-    title: 'No claims. No warranties.',
-    body: 'We are a US-incorporated company and subject to US law. We do not permit access to UK data from outside the UK and have engineered against it, but we will not tell you that no foreign authority could ever compel production of data we control, because that would not be true of any US company. What we do commit to: we will tell you before disclosing anything in response to legal process unless we are prohibited from doing so, we will challenge anything that looks overbroad, and we will disclose only the minimum required by law.',
-  },
 };
 
 export const agreements = [
@@ -171,7 +148,7 @@ export const agreements = [
       'Sub-processors, with advance notice of changes and your right to object',
       'Our assistance with patients’ rights requests, including that we give material to you to review rather than answering patients directly',
       'Breach notification to you without undue delay, so you can meet your own 72-hour duty',
-      'Return or destruction of your data at the end',
+      'Return or destruction of your data at the end, with written confirmation on request',
     ],
   },
 ];
@@ -191,17 +168,3 @@ export const notAsking = [
   'Any public endorsement, case study or quote. We will not attribute anything to you without asking first',
   'Any patient data for our own purposes. It is not used to train or improve anything',
 ];
-
-export const inWriting = {
-  heading: 'What we put in writing.',
-  lead: 'These are terms we commit to in the evaluation agreement, not aspirations.',
-  items: [
-    'A signed Article 28 processor agreement before any patient information is processed.',
-    'An International Data Transfer Agreement and transfer risk assessment, as a backstop to our UK data residency.',
-    'A plain-English description of our safeguards and our data protection impact assessment, available to your team.',
-    'A named privacy contact and a named clinical safety contact you can reach directly for the duration.',
-    'Advance notice before any material change to the sub-processors handling your data.',
-    'Your data returned or securely destroyed when the evaluation ends, with written confirmation on request.',
-    'No fee, and no obligation to continue at the end of the evaluation period.',
-  ],
-};
