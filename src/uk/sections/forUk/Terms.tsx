@@ -12,7 +12,7 @@ const ListCard = ({ title, children }: { title: string; children: ReactNode }) =
 );
 
 export const Agreements = () => (
-  <section id="agreements" className="px-6 md:px-24 pb-24 md:pb-32 relative z-10">
+  <section id="agreements" className="px-6 md:px-24 py-24 md:py-32 relative z-10">
     <div className="max-w-6xl mx-auto">
       <h2 className={`reveal ${type.heading} font-semibold text-nousna-blue leading-tight mb-10`}>What you would be agreeing to</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-20">
