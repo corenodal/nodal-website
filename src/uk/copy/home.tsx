@@ -40,7 +40,7 @@ export const homeSolution: SolutionCopy = {
 };
 
 export const homeStory: StoryCopy = {
-  heading: 'How a session could work with Nousna',
+  heading: 'How a session works with Nousna',
   steps: ukSessionSteps,
 };
 

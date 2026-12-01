@@ -10,7 +10,7 @@ export const productHero: ProductHeroCopy = {
 };
 
 export const productWorkflow: WorkflowCopy = {
-  heading: 'How a session could work',
+  heading: 'How a session works',
   steps: [
     { title: 'Agree.', desc: 'Recording starts only once your patient has agreed. Patients can decline with no effect on their care.' },
     { title: 'Draft.', desc: 'A draft note in your format, drawn only from what was said in the session, for you to review and edit.' },
