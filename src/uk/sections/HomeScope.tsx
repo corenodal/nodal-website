@@ -9,19 +9,17 @@ export const HomeScope = () => (
       <h2 className={`${type.heading} font-semibold text-nousna-blue leading-tight text-center mb-4`}>{copy.heading}</h2>
       <p className={`${type.body} text-nousna-graphite font-light leading-relaxed text-center max-w-2xl mx-auto mb-12 md:mb-14`}>{copy.lead}</p>
 
-      <ul className="bg-white rounded-2xl border border-slate-100 shadow-sm px-6 md:px-10 divide-y divide-slate-100">
+      <div className="max-w-xl mx-auto bg-nousna-white rounded-2xl border border-slate-100 p-6 md:p-10 shadow-sm">
+        <h3 className={`${type.ui} font-semibold text-nousna-graphite-soft pb-2`}>{copy.itemsTitle}</h3>
         {copy.items.map((item) => (
-          <li key={item.title} className="flex items-start md:items-center gap-4 md:gap-6 py-5">
-            <span className="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-nousna-green/10 text-nousna-green">
-              <item.icon className="w-5 h-5" aria-hidden="true" />
-            </span>
-            <div className="md:flex md:items-baseline md:gap-6">
-              <p className={`${type.body} font-semibold text-nousna-blue md:w-36 md:flex-shrink-0`}>{item.title}</p>
-              <p className={`${type.body} text-nousna-graphite font-light`}>{item.detail}</p>
+          <div key={item.label} className="flex items-center gap-4 py-4 border-b border-slate-100">
+            <div className="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 bg-nousna-green/10 text-nousna-green">
+              <item.icon className="w-5 h-5" />
             </div>
-          </li>
+            <p className={`${type.body} font-semibold text-nousna-blue`}>{item.label}</p>
+          </div>
         ))}
-      </ul>
+      </div>
 
       <p className={`${type.content} text-nousna-graphite text-center mt-10`}>{copy.boundary}</p>
       <div className="text-center mt-3">
