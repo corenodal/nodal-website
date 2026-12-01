@@ -71,7 +71,7 @@ export const featureRows: FeatureRow[] = [
 
 export const practiceTypes: PracticeTypesCopy = {
   heading: 'Designed for independent practices.',
-  lead: 'The evaluation is open to independent mental-health practices in England, Scotland and Wales.',
+  lead: 'The evaluation is open to independent health practitioners in England, Scotland and Wales.',
   practices: [
     { title: 'Solo practice', points: ['Draft notes from the session, ready for your review', 'Your templates and your note structure', 'Past notes compiled, so you can find what you wrote'] },
     { title: 'Small group practice', points: ['Consistent note formats across your team', 'Each clinician reviews and edits their own notes', 'Your practice remains the data controller'] },

@@ -22,7 +22,7 @@ export const hero = {
 export const whatThisIs = {
   heading: 'What this is',
   paragraphs: [
-    'A short, time-limited evaluation of a documentation tool with a small number of independent mental-health practices. Clinicians use Nousna in real sessions for around four weeks and tell us candidly how it performs. There is no fee, and no obligation to continue afterwards.',
+    'A short, time-limited evaluation of a documentation tool with a small number of independent health practitioners. Clinicians use Nousna in real sessions for around four weeks and tell us candidly how it performs. There is no fee, and no obligation to continue afterwards.',
     'It is an evaluation of software. We are not testing a clinical intervention, not allocating patients to anything, and not collecting patient data to answer a research question of our own.',
   ],
   purpose: [
@@ -93,7 +93,7 @@ export const design = {
       body: 'Patients’ UK GDPR rights (access, rectification, erasure, restriction, objection, portability) are exercised through your practice as controller. We support you in meeting them within the statutory deadlines.',
       details: [
         { lead: 'What we do.', rest: 'On your instruction we locate, export, correct or delete the material we hold for a patient, and confirm back to you when it is done.' },
-        { lead: 'We don’t answer patients directly.', rest: 'Material goes to you for review before it goes anywhere, because in a mental-health context you may need to consider whether an exemption applies before disclosing.' },
+        { lead: 'We don’t answer patients directly.', rest: 'Material goes to you for review before it goes anywhere, because in a clinical context you may need to consider whether an exemption applies before disclosing.' },
         { lead: 'Complaints.', rest: 'Patients may complain to your practice, to us, or to the Information Commissioner’s Office.' },
       ],
     },
