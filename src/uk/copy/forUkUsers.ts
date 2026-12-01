@@ -76,7 +76,7 @@ export const design = {
       details: [
         { lead: 'No clinical suggestions.', rest: 'Nousna does not propose diagnoses, treatments, follow-up intervals or clinical terminology of its own.' },
         { lead: 'Every output is a draft.', rest: 'You review and edit it before you use it.' },
-        { lead: 'Past notes compiled.', rest: 'Your past notes for a patient can be compiled into one place and are organised and queryable, so you can find what you wrote. Nousna does not interpret them or draw conclusions across them.' },
+        { lead: 'Past notes compiled.', rest: 'Your past notes for a patient can be compiled into one place and are organised and accessible, so you can find what you wrote. Nousna does not interpret them or draw conclusions across them.' },
       ],
     },
     {

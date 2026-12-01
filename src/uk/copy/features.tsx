@@ -43,10 +43,10 @@ export const featureRows: FeatureRow[] = [
   },
   {
     title: 'Your past notes, compiled.',
-    description: 'Your past notes for a patient can be compiled into one place, organised and queryable, so you can find what you wrote. Nousna does not interpret them or draw conclusions across them.',
+    description: 'Your past notes for a patient can be compiled into one place, organised and accessible, so you can find what you wrote. Nousna does not interpret them or draw conclusions across them.',
     bullets: [
       { icon: Layers, label: 'Past notes in one place', detail: '' },
-      { icon: Search, label: 'Organised and queryable', detail: '' },
+      { icon: Search, label: 'Organised and accessible', detail: '' },
       { icon: ListChecks, label: 'Actions listed only when stated in the session', detail: '' },
     ],
     visual: <CompiledNotesMock />,
