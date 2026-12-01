@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { type } from '../../styles/typography';
 import NousnaLogo from '../../assets/nousna-logo.svg';
 import { legalFootnote, disclaimer } from '../copy/footnote';
-import { ukInfo } from '../copy/placeholders';
 
 const columns = [
   { title: 'Product', links: [['Features', '/features'], ['Demo videos', '/demo-videos'], ['Intended purpose', '/intended-purpose']] },
@@ -38,7 +37,7 @@ export const UKFooter = ({ showDisclaimer = false }: { showDisclaimer?: boolean 
       <div className={`pt-8 border-t border-slate-700/50 ${type.ui} font-light text-slate-500 space-y-4`}>
         <p>© 2026 Nousna. All rights reserved.</p>
         {showDisclaimer && (
-          <p className="leading-relaxed max-w-3xl">{disclaimer} Last updated {ukInfo.lastUpdated}.</p>
+          <p className="leading-relaxed max-w-3xl">{disclaimer}</p>
         )}
         <p className="leading-relaxed max-w-3xl">{legalFootnote}</p>
       </div>
