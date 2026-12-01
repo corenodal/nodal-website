@@ -44,8 +44,8 @@ export const homeStory: StoryCopy = {
 };
 
 export const homeScope = {
-  heading: 'Everything Nousna writes comes from your session and the documents you give it.',
-  lead: 'It transcribes, summarises and drafts. You review and edit everything it produces, and nothing is sent or filed without you.',
+  heading: 'What Nousna does',
+  lead: 'Nousna is intended to transcribe, summarise and draft. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
   itemsTitle: 'What it does',
   items: [
     { icon: FileText, label: 'Transcribes the session for you to check' },
