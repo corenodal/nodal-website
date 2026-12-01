@@ -50,9 +50,10 @@ export const Navbar = () => {
         isScrolled ? "bg-nousna-white/90 backdrop-blur-md border-b border-slate-200 py-4 shadow-sm" : "bg-transparent"
       )}
     >
-      <div className="max-w-7xl mx-auto flex items-center justify-between">
+      <div className={cn(isUK ? 'max-w-6xl' : 'max-w-7xl', 'mx-auto flex items-center justify-between')}>
         <Link to="/" onClick={handleLogoClick} className="flex items-center">
-          <img src={NousnaLogo} alt="Nousna" className="h-16" />
+          {/* The logo SVG has ~25px of empty space on its left at h-16 */}
+          <img src={NousnaLogo} alt="Nousna" className={cn('h-16', isUK && '-ml-[25px]')} />
         </Link>
 
         {/* Desktop Links */}
