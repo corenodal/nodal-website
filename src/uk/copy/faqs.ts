@@ -46,7 +46,7 @@ export const faqGroups = [
       ] },
       { q: 'How do our patients exercise their rights?', a: [
         'Patients’ UK GDPR rights (access, rectification, erasure, restriction, objection, portability) are exercised through your practice as controller. We support you in meeting them within the statutory deadlines. On your instruction we locate, export, correct or delete the material we hold and confirm back to you when it is done.',
-        'We do not respond to patients directly. Material comes to you first, because in a mental-health context you may need to consider whether an exemption applies (including the serious harm exemption in the Data Protection Act 2018) and whether the opinion of the appropriate health professional is needed, before anything is disclosed. That judgement is yours, not ours.',
+        'We do not respond to patients directly. Material comes to you first, because in a clinical context you may need to consider whether an exemption applies (including the serious harm exemption in the Data Protection Act 2018) and whether the opinion of the appropriate health professional is needed, before anything is disclosed. That judgement is yours, not ours.',
         'A patient may contact the Information Commissioner’s Office at any time.',
       ] },
       { q: 'What happens to session audio and the transcript?', a: [
@@ -68,7 +68,7 @@ export const faqGroups = [
       ] },
       { q: 'Do you have a Clinical Safety Officer?', a: [
         'We have a Clinical Safety Lead, who is a registered clinician. In UK health IT, Clinical Safety Officer is a specific term from the NHS clinical risk management standards, and it implies a whole apparatus (a clinical risk management system, a formal safety case report signed under those standards) that belongs to the NHS assurance route we have not yet begun.',
-        'What we do have: a named clinical safety contact you can reach, a hazard log, testing of the behaviours that matter most in mental-health documentation, and a route for you to raise a concern about an output that goes straight to that person.',
+        'What we do have: a named clinical safety contact you can reach, a hazard log, testing of the behaviours that matter most in clinical documentation, and a route for you to raise a concern about an output that goes straight to that person.',
       ] },
       { q: 'Are you certified to ISO 27001, Cyber Essentials or SOC 2?', a: [
         'No, not yet. Independent assessment is planned as we grow. In the meantime we share our documentation with your team and let you judge it.',

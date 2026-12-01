@@ -10,12 +10,12 @@ export const productHero: ProductHeroCopy = {
 };
 
 export const productWorkflow: WorkflowCopy = {
-  heading: 'How a session could work',
+  heading: 'How a session works',
   steps: [
     { title: 'Agree.', desc: 'Recording starts only once your patient has agreed. Patients can decline with no effect on their care.' },
     { title: 'Draft.', desc: 'A draft note in your format, drawn only from what was said in the session, for you to review and edit.' },
     { title: 'Review.', desc: 'Letters and summaries are drafted for your review, and actions stated in the session are listed. Nothing is sent or filed without you.' },
-    { title: 'Find.', desc: 'Your past notes are compiled in one place, organised and queryable, so you can find what you wrote.' },
+    { title: 'Find.', desc: 'Your past notes are compiled in one place, organised and accessible, so you can find what you wrote.' },
   ],
   followUps: ['Letter to GP drafted for review', 'Session summary drafted for review', 'Actions stated in the session listed'],
   tags: ['Past notes', 'Letters', 'Summaries'],

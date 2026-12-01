@@ -17,7 +17,7 @@ export const UKFooter = ({ showDisclaimer = false }: { showDisclaimer?: boolean 
         <div>
           <img src={NousnaLogo} alt="Nousna" className="h-16 brightness-0 invert mb-6" />
           <p className={`${type.ui} font-light leading-relaxed text-slate-400`}>
-            A documentation assistant for independent mental-health practices.
+            A documentation assistant for independent health practitioners.
           </p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 md:col-span-3 gap-6">
@@ -36,11 +36,11 @@ export const UKFooter = ({ showDisclaimer = false }: { showDisclaimer?: boolean 
         </div>
       </div>
       <div className={`pt-8 border-t border-slate-700/50 ${type.ui} font-light text-slate-500 space-y-4`}>
+        <p>© 2026 Nousna. All rights reserved.</p>
         {showDisclaimer && (
           <p className="leading-relaxed max-w-3xl">{disclaimer} Last updated {ukInfo.lastUpdated}.</p>
         )}
         <p className="leading-relaxed max-w-3xl">{legalFootnote}</p>
-        <p>© 2026 Nodal, Inc. Informational, not a certification or warranty.</p>
       </div>
     </div>
   </footer>

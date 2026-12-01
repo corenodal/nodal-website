@@ -43,10 +43,10 @@ export const featureRows: FeatureRow[] = [
   },
   {
     title: 'Your past notes, compiled.',
-    description: 'Your past notes for a patient can be compiled into one place, organised and queryable, so you can find what you wrote. Nousna does not interpret them or draw conclusions across them.',
+    description: 'Your past notes for a patient can be compiled into one place, organised and accessible, so you can find what you wrote. Nousna does not interpret them or draw conclusions across them.',
     bullets: [
       { icon: Layers, label: 'Past notes in one place', detail: '' },
-      { icon: Search, label: 'Organised and queryable', detail: '' },
+      { icon: Search, label: 'Organised and accessible', detail: '' },
       { icon: ListChecks, label: 'Actions listed only when stated in the session', detail: '' },
     ],
     visual: <CompiledNotesMock />,
@@ -71,7 +71,7 @@ export const featureRows: FeatureRow[] = [
 
 export const practiceTypes: PracticeTypesCopy = {
   heading: 'Designed for independent practices.',
-  lead: 'The evaluation is open to independent mental-health practices in England, Scotland and Wales.',
+  lead: 'The evaluation is open to independent health practitioners in England, Scotland and Wales.',
   practices: [
     { title: 'Solo practice', points: ['Draft notes from the session, ready for your review', 'Your templates and your note structure', 'Past notes compiled, so you can find what you wrote'] },
     { title: 'Small group practice', points: ['Consistent note formats across your team', 'Each clinician reviews and edits their own notes', 'Your practice remains the data controller'] },
