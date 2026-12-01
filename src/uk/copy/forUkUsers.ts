@@ -8,9 +8,7 @@ export const pageLinks = [
   { id: 'eligibility', label: 'Who can take part' },
   { id: 'design', label: 'How the evaluation is designed' },
   { id: 'ledger', label: 'Where our UK work has got to' },
-  { id: 'transfer', label: 'Transfer paperwork' },
   { id: 'agreements', label: 'What you would be agreeing to' },
-  { id: 'in-writing', label: 'What we put in writing' },
 ];
 
 export const hero = {
@@ -26,8 +24,7 @@ export const whatThisIs = {
     'It is an evaluation of software. We are not testing a clinical intervention, not allocating patients to anything, and not collecting patient data to answer a research question of our own.',
   ],
   purpose: [
-    'Nousna is intended to transcribe a session, summarise what was discussed in it, and draft documentation (notes, letters and summaries) for a clinician to review and edit. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
-    'Everything Nousna produces is drawn from what was said in the session or from documents you give it. It does not add clinical suggestions, recommendations or other information beyond that.',
+    'Nousna is intended to transcribe, summarise and draft. It is not intended to diagnose, to monitor a condition, or to recommend or determine treatment.',
   ],
 };
 
@@ -58,7 +55,8 @@ export const design = {
       details: [
         { lead: 'Region configuration.', rest: 'Storage, processing and model inference for UK practices are pinned to UK regions.' },
         { lead: 'Access design.', rest: 'Access to UK data is governed by role-based controls intended to keep it within the UK administration boundary, and changes to records are timestamped.' },
-        { lead: 'Transfer paperwork all the same.', rest: 'Nodal, Inc. is incorporated outside the UK, so we also put an International Data Transfer Agreement and a transfer risk assessment in place, rather than rely on data residency alone.' },
+        { lead: 'Transfer paperwork all the same.', rest: 'The Information Commissioner’s test for a restricted transfer turns on whether the organisation receiving the data is a separate legal entity outside the UK, not on where it keeps its servers. Nodal, Inc. is incorporated in the United States, so we also put an International Data Transfer Agreement and a transfer risk assessment in place, rather than rely on data residency alone.' },
+        { lead: 'No claims about US law.', rest: 'As a US company we are subject to US law. We do not permit access to UK data from outside the UK and have engineered against it, but we will not tell you that no foreign authority could ever compel production of data we control. We will tell you before disclosing anything in response to legal process unless we are prohibited from doing so, challenge anything that looks overbroad, and disclose only the minimum required by law.' },
         { lead: 'Sub-processors.', rest: 'We publish the list of who handles what and where, and we tell you in advance of a material change.' },
       ],
     },
@@ -138,18 +136,6 @@ export const ledger = {
   ],
 };
 
-export const transfer = {
-  heading: 'Why we do the transfer paperwork even though data stays in the UK',
-  paragraphs: [
-    'UK session data is stored and processed in the United Kingdom, model inference runs on a UK-region endpoint, and access is restricted to personnel here. The Information Commissioner’s test for a restricted transfer turns on whether the organisation receiving the data is a separate legal entity located outside the UK, not on where that organisation keeps its servers. Nodal, Inc. is incorporated in the United States. On the face of that test, your disclosure to us engages the rules whatever our hosting arrangements are.',
-    'So we do both. Data residency is the substance of the protection. The International Data Transfer Agreement and the transfer risk assessment are the paperwork that means the question does not have to be argued.',
-  ],
-  noClaims: {
-    title: 'No claims. No warranties.',
-    body: 'We are a US-incorporated company and subject to US law. We do not permit access to UK data from outside the UK and have engineered against it, but we will not tell you that no foreign authority could ever compel production of data we control, because that would not be true of any US company. What we do commit to: we will tell you before disclosing anything in response to legal process unless we are prohibited from doing so, we will challenge anything that looks overbroad, and we will disclose only the minimum required by law.',
-  },
-};
-
 export const agreements = [
   {
     title: 'The evaluation agreement',
@@ -171,7 +157,7 @@ export const agreements = [
       'Sub-processors, with advance notice of changes and your right to object',
       'Our assistance with patients’ rights requests, including that we give material to you to review rather than answering patients directly',
       'Breach notification to you without undue delay, so you can meet your own 72-hour duty',
-      'Return or destruction of your data at the end',
+      'Return or destruction of your data at the end, with written confirmation on request',
     ],
   },
 ];
@@ -191,17 +177,3 @@ export const notAsking = [
   'Any public endorsement, case study or quote. We will not attribute anything to you without asking first',
   'Any patient data for our own purposes. It is not used to train or improve anything',
 ];
-
-export const inWriting = {
-  heading: 'What we put in writing.',
-  lead: 'These are terms we commit to in the evaluation agreement, not aspirations.',
-  items: [
-    'A signed Article 28 processor agreement before any patient information is processed.',
-    'An International Data Transfer Agreement and transfer risk assessment, as a backstop to our UK data residency.',
-    'A plain-English description of our safeguards and our data protection impact assessment, available to your team.',
-    'A named privacy contact and a named clinical safety contact you can reach directly for the duration.',
-    'Advance notice before any material change to the sub-processors handling your data.',
-    'Your data returned or securely destroyed when the evaluation ends, with written confirmation on request.',
-    'No fee, and no obligation to continue at the end of the evaluation period.',
-  ],
-};

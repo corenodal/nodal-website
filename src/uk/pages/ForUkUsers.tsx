@@ -3,7 +3,8 @@ import { OnThisPage } from '../sections/OnThisPage';
 import { WhatThisIs, Eligibility } from '../sections/forUk/Overview';
 import { Design } from '../sections/forUk/Design';
 import { Ledger } from '../sections/forUk/Ledger';
-import { Transfer, Agreements, InWriting } from '../sections/forUk/Terms';
+import { Agreements } from '../sections/forUk/Terms';
+import { EvaluationCTA } from '../sections/EvaluationCTA';
 import { UKFooter } from '../sections/UKFooter';
 import { hero, pageLinks } from '../copy/forUkUsers';
 import { ukBadges } from '../copy/home';
@@ -18,9 +19,8 @@ export const ForUkUsers = ({ isLoading }: { isLoading: boolean }) => {
     <Eligibility />
     <Design />
     <Ledger />
-    <Transfer />
     <Agreements />
-    <InWriting />
+    <EvaluationCTA showLink={false} />
     <UKFooter showDisclaimer />
   </div>
   );
