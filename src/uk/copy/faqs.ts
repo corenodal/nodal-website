@@ -86,7 +86,7 @@ export const faqGroups = [
         'Where a patient may lack capacity to understand what recording involves, please do not record. There is no benefit to the patient that would justify it, and capacity can fluctuate, so it is a judgement to make on the day rather than once at the outset.',
       ] },
       { q: 'Who is Nousna, and who do we contract with?', a: [
-        'Nousna is a product of Nodal, Inc., a company incorporated in the United States with its principal place of business in Richardson, Texas. The evaluation agreement and the Article 28 processor agreement are with that entity, and our UK representative under Article 27 of the UK GDPR is named in the footer of every page here. Both agreements for UK practices are governed by English law and the courts of England and Wales.',
+        'Nousna is a product of Nodal, Inc., a company incorporated in the United States with its principal place of business in Richardson, Texas. The evaluation agreement and the Article 28 processor agreement are with that entity, and our UK representative under Article 27 of the UK GDPR is named in our privacy notice. Both agreements for UK practices are governed by English law and the courts of England and Wales.',
       ] },
       { q: 'What does it cost, and what are we committing to?', a: [
         'There is no fee for the evaluation. Taking part is under a short written agreement covering confidentiality, data protection terms and the feedback we are asking for, and there is no obligation to continue when the evaluation period ends. You can stop at any time, for any reason, with no penalty.',

@@ -33,7 +33,7 @@ export const whatThisIs = {
 
 export const eligibility = [
   { who: 'Independent practices in England, Scotland or Wales', eligible: true, note: 'This is who the evaluation is designed for.' },
-  { who: 'NHS organisations', eligible: false, note: 'The NHS assurance route (DTAC, the Data Security and Protection Toolkit, Cyber Essentials Plus and the clinical safety standards that accompany them) is a work in progress, and we are unable to take an NHS organisation into an evaluation without it.' },
+  { who: 'NHS organisations', eligible: false, note: 'The NHS assurance route (DTAC, the Data Security and Protection Toolkit, Cyber Essentials Plus and the clinical safety standards that accompany them) is work we have not yet begun, and we are unable to take an NHS organisation into an evaluation without it.' },
   { who: 'Practices in Northern Ireland', eligible: false, note: 'Northern Ireland is a separate regulatory market under the Windsor Framework, applying EU rules rather than the Great Britain regime. Our assessment currently covers Great Britain.' },
   { who: 'Practices seeing patients under 18', eligible: false, note: 'The evaluation and its patient materials are designed around adults.' },
   { who: 'Sessions with patients who may lack capacity', eligible: false, note: 'Where a patient may not be able to understand what recording involves, we ask that you do not record. Capacity can fluctuate, so this is a judgement on the day rather than once at the outset.' },
@@ -131,7 +131,7 @@ export const ledger = {
     { status: 'in-place' as Status, title: 'Patient-facing materials', desc: 'A short notice and a fuller notice for you to give patients, plus an agreement step built into the product.' },
     { status: 'planned' as Status, title: 'ICO registration', desc: 'Our registration and data protection fee are being completed before the evaluation begins.' },
     { status: 'planned' as Status, title: 'Data protection impact assessment', desc: 'A DPIA covering this evaluation is being finalised, and will be available to participating practices.' },
-    { status: 'planned' as Status, title: 'UK representative', desc: 'Our representative under Article 27 UK GDPR is being appointed and will be named in the footer of every page here.' },
+    { status: 'planned' as Status, title: 'UK representative', desc: 'Our representative under Article 27 UK GDPR is being appointed and will be named in our privacy notice.' },
     { status: 'not-started' as Status, title: 'Independent security assessment', desc: 'We have not completed an independent third-party security assessment, and hold no security certification. We would rather say so than imply one exists.' },
     { status: 'not-started' as Status, title: 'NHS assurance route', desc: 'DTAC, the Data Security and Protection Toolkit and Cyber Essentials Plus have not been begun. This is why Nousna is not available to NHS organisations.' },
     { status: 'not-started' as Status, title: 'Northern Ireland assessment', desc: 'No assessment has been made for the Northern Ireland market, which applies different rules. Practices there are out of scope.' },
