@@ -54,11 +54,11 @@ export const FeaturesHero = ({ isLoading = false, copy = usCopy }: { isLoading?:
   return (
     <section
       ref={containerRef}
-      className={`relative min-h-screen flex flex-col justify-center items-center px-6 md:px-24 pt-32 pb-20 z-10 ${split ? 'overflow-hidden' : ''}`}
+      className="relative min-h-screen flex flex-col justify-center items-center px-6 md:px-24 pt-32 pb-20 z-10"
     >
       <div
         className={split
-          ? 'max-w-5xl xl:max-w-7xl mx-auto w-full grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] gap-16 items-center'
+          ? 'max-w-5xl xl:max-w-6xl mx-auto w-full grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] gap-16 items-center'
           : 'max-w-5xl mx-auto w-full'}
       >
         <div>
@@ -97,7 +97,7 @@ export const FeaturesHero = ({ isLoading = false, copy = usCopy }: { isLoading?:
             className="fh-cta relative max-h-[440px] md:max-h-[520px] overflow-hidden xl:max-h-none xl:overflow-visible"
             style={{ opacity: 0, transform: 'translateY(20px)' }}
           >
-            <div className="xl:w-[135%]">{copy.visual}</div>
+            {copy.visual}
             <div aria-hidden="true" className="xl:hidden absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-nousna-white to-transparent" />
           </div>
         )}

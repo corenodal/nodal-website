@@ -27,7 +27,7 @@ const Section = ({ label, children }: { label: string; children: ReactNode }) =>
 );
 
 export const AppMock = () => (
-  <div className="rounded-2xl overflow-hidden shadow-[0_25px_60px_-12px_rgba(0,0,0,0.25)] border border-slate-100 bg-nousna-white md:aspect-[16/10] flex">
+  <div className="rounded-2xl overflow-hidden shadow-[0_25px_60px_-12px_rgba(0,0,0,0.25)] border border-slate-100 bg-nousna-white flex">
     <div className="hidden md:flex flex-col items-center gap-6 w-14 py-6 bg-white border-r border-slate-100 text-nousna-graphite-soft">
       <Home className="w-5 h-5" />
       <Users className="w-5 h-5 text-nousna-green" />
