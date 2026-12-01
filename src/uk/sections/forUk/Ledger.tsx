@@ -3,7 +3,7 @@ import { ledger, type Status } from '../../copy/forUkUsers';
 
 const groups: { status: Status; label: string; dot: string }[] = [
   { status: 'in-place', label: 'In place', dot: 'bg-nousna-green' },
-  { status: 'planned', label: 'Planned / in progress', dot: 'bg-nousna-violet' },
+  { status: 'planned', label: 'In progress', dot: 'bg-nousna-violet' },
   { status: 'not-started', label: 'Not started', dot: 'bg-slate-400' },
 ];
 

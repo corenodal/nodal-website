@@ -119,7 +119,7 @@ export const design = {
 export const ledger = {
   heading: 'Where our UK work has got to',
   sub: 'Some of this is finished. Some of it is a work in progress.',
-  note: `This reflects our position as at ${ukInfo.publicationDate} and is updated as items close. Items marked planned, in progress or not started are not in place, and nothing elsewhere on this site should be read as saying they are.`,
+  note: `This reflects our position as at ${ukInfo.publicationDate} and is updated as items close. Items marked in progress or not started are not in place, and nothing elsewhere on this site should be read as saying they are.`,
   items: [
     { status: 'in-place' as Status, title: 'Role and contract structure', desc: 'Article 28 processor terms are drafted for signature with each practice before any patient information is processed.' },
     { status: 'in-place' as Status, title: 'Transfer paperwork', desc: 'An International Data Transfer Agreement and a transfer risk assessment are prepared, as a backstop to UK data residency.' },
