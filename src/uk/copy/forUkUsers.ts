@@ -1,7 +1,7 @@
 import { ukInfo } from './placeholders';
 
 export type Detail = { lead: string; rest: string };
-export type Status = 'in-place' | 'planned' | 'not-started';
+export type Status = 'live' | 'in-progress' | 'planned';
 
 export const pageLinks = [
   { id: 'what', label: 'What this is' },
@@ -119,20 +119,20 @@ export const design = {
 export const ledger = {
   heading: 'Where our UK work has got to',
   sub: 'Some of this is finished. Some of it is a work in progress.',
-  note: `This reflects our position as at ${ukInfo.publicationDate} and is updated as items close. Items marked in progress or not started are not in place, and nothing elsewhere on this site should be read as saying they are.`,
+  note: `This reflects our position as at ${ukInfo.publicationDate} and is updated as items close. Items marked in progress or planned are not in place, and nothing elsewhere on this site should be read as saying they are.`,
   items: [
-    { status: 'in-place' as Status, title: 'Role and contract structure', desc: 'Article 28 processor terms are drafted for signature with each practice before any patient information is processed.' },
-    { status: 'in-place' as Status, title: 'Transfer paperwork', desc: 'An International Data Transfer Agreement and a transfer risk assessment are prepared, as a backstop to UK data residency.' },
-    { status: 'in-place' as Status, title: 'UK data residency', desc: 'UK session data is held in UK infrastructure, and the model endpoint used to draft text is configured to a UK region.' },
-    { status: 'in-place' as Status, title: 'Intended-purpose statement', desc: 'The UK feature set is scoped to match it, with a written classification assessment behind it.' },
-    { status: 'in-place' as Status, title: 'Clinician review', desc: 'Every output is presented as an editable draft for the clinician to review before use.' },
-    { status: 'in-place' as Status, title: 'Patient-facing materials', desc: 'A short notice and a fuller notice for you to give patients, plus an agreement step built into the product.' },
-    { status: 'planned' as Status, title: 'ICO registration', desc: 'Our registration and data protection fee are being completed before the evaluation begins.' },
-    { status: 'planned' as Status, title: 'Data protection impact assessment', desc: 'A DPIA covering this evaluation is being finalised, and will be available to participating practices.' },
-    { status: 'planned' as Status, title: 'UK representative', desc: 'Our representative under Article 27 UK GDPR is being appointed and will be named in our privacy notice.' },
-    { status: 'not-started' as Status, title: 'Independent security assessment', desc: 'We have not completed an independent third-party security assessment, and hold no security certification. We would rather say so than imply one exists.' },
-    { status: 'not-started' as Status, title: 'NHS assurance route', desc: 'DTAC, the Data Security and Protection Toolkit and Cyber Essentials Plus have not been begun. This is why Nousna is not available to NHS organisations.' },
-    { status: 'not-started' as Status, title: 'Northern Ireland assessment', desc: 'No assessment has been made for the Northern Ireland market, which applies different rules. Practices there are out of scope.' },
+    { status: 'live' as Status, title: 'Role and contract structure', desc: 'Article 28 processor terms are drafted for signature with each practice before any patient information is processed.' },
+    { status: 'live' as Status, title: 'Transfer paperwork', desc: 'An International Data Transfer Agreement and a transfer risk assessment are prepared, as a backstop to UK data residency.' },
+    { status: 'live' as Status, title: 'UK data residency', desc: 'UK session data is held in UK infrastructure, and the model endpoint used to draft text is configured to a UK region.' },
+    { status: 'live' as Status, title: 'Intended-purpose statement', desc: 'The UK feature set is scoped to match it, with a written classification assessment behind it.' },
+    { status: 'live' as Status, title: 'Clinician review', desc: 'Every output is presented as an editable draft for the clinician to review before use.' },
+    { status: 'live' as Status, title: 'Patient-facing materials', desc: 'A short notice and a fuller notice for you to give patients, plus an agreement step built into the product.' },
+    { status: 'in-progress' as Status, title: 'ICO registration', desc: 'Our registration and data protection fee are being completed before the evaluation begins.' },
+    { status: 'in-progress' as Status, title: 'Data protection impact assessment', desc: 'A DPIA covering this evaluation is being finalised, and will be available to participating practices.' },
+    { status: 'in-progress' as Status, title: 'UK representative', desc: 'Our representative under Article 27 UK GDPR is being appointed and will be named in our privacy notice.' },
+    { status: 'planned' as Status, title: 'Independent security assessment', desc: 'We have not completed an independent third-party security assessment, and hold no security certification. We would rather say so than imply one exists.' },
+    { status: 'planned' as Status, title: 'NHS assurance route', desc: 'DTAC, the Data Security and Protection Toolkit and Cyber Essentials Plus have not been begun. This is why Nousna is not available to NHS organisations.' },
+    { status: 'planned' as Status, title: 'Northern Ireland assessment', desc: 'No assessment has been made for the Northern Ireland market, which applies different rules. Practices there are out of scope.' },
   ],
 };
 
