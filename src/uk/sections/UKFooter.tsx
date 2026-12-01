@@ -36,11 +36,11 @@ export const UKFooter = ({ showDisclaimer = false }: { showDisclaimer?: boolean 
         </div>
       </div>
       <div className={`pt-8 border-t border-slate-700/50 ${type.ui} font-light text-slate-500 space-y-4`}>
+        <p>© 2026 Nousna. All rights reserved.</p>
         {showDisclaimer && (
           <p className="leading-relaxed max-w-3xl">{disclaimer} Last updated {ukInfo.lastUpdated}.</p>
         )}
         <p className="leading-relaxed max-w-3xl">{legalFootnote}</p>
-        <p>© 2026 Nodal, Inc. Informational, not a certification or warranty.</p>
       </div>
     </div>
   </footer>
