@@ -49,44 +49,56 @@ export const FeaturesHero = ({ isLoading = false, copy = usCopy }: { isLoading?:
     return () => ctx.revert();
   }, [isLoading]);
 
+  const split = Boolean(copy.visual);
+
   return (
     <section
       ref={containerRef}
-      className="relative min-h-screen flex flex-col justify-center items-center px-6 md:px-24 pt-32 pb-20 z-10"
+      className={`relative min-h-screen flex flex-col justify-center items-center px-6 md:px-24 pt-32 pb-20 z-10 ${split ? 'overflow-hidden' : ''}`}
     >
-      <div className="max-w-5xl mx-auto w-full">
-        <h1 className={`${type.display} font-semibold tracking-tight leading-[1.02] text-nousna-blue mb-10`}>
-          {copy.lines.map((line, i) => (
-            <div key={line} className="overflow-hidden pb-2">
-              <span className={`fh-line block ${i === 1 ? 'text-nousna-violet' : ''}`}>{line}</span>
-            </div>
-          ))}
-        </h1>
+      <div
+        className={split
+          ? 'max-w-5xl xl:max-w-7xl mx-auto w-full grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] gap-16 items-center'
+          : 'max-w-5xl mx-auto w-full'}
+      >
+        <div>
+          <h1 className={`${type.display} ${split ? 'xl:text-5xl 2xl:text-6xl xl:mb-8' : ''} font-semibold tracking-tight leading-[1.02] text-nousna-blue mb-10`}>
+            {copy.lines.map((line, i) => (
+              <div key={line} className="overflow-hidden pb-2">
+                <span className={`fh-line block ${i === 1 ? 'text-nousna-violet' : ''}`}>{line}</span>
+              </div>
+            ))}
+          </h1>
 
-        <p
-          className={`fh-sub ${type.subheading} text-nousna-graphite font-light leading-relaxed max-w-3xl`}
-          style={{ opacity: 0, transform: 'translateY(20px)' }}
-        >
-          {copy.sub}
-        </p>
-
-        <div className="fh-cta mt-10 flex" style={{ opacity: 0, transform: 'translateY(20px)' }}>
-          <Link
-            to={copy.cta.to}
-            className={`px-10 py-5 bg-nousna-green text-white ${type.body} font-semibold rounded-xl hover:brightness-105 transition-all flex items-center justify-center group shadow-md hover:shadow-xl hover:-translate-y-0.5`}
+          <p
+            className={`fh-sub ${type.subheading} ${split ? 'xl:text-xl' : ''} text-nousna-graphite font-light leading-relaxed max-w-3xl`}
+            style={{ opacity: 0, transform: 'translateY(20px)' }}
           >
-            {copy.cta.label}
-            <ArrowRight className="ml-2 w-6 h-6 group-hover:translate-x-1 transition-transform" />
-          </Link>
+            {copy.sub}
+          </p>
+
+          <div className="fh-cta mt-10 flex" style={{ opacity: 0, transform: 'translateY(20px)' }}>
+            <Link
+              to={copy.cta.to}
+              className={`px-10 py-5 bg-nousna-green text-white ${type.body} font-semibold rounded-xl hover:brightness-105 transition-all flex items-center justify-center group shadow-md hover:shadow-xl hover:-translate-y-0.5`}
+            >
+              {copy.cta.label}
+              <ArrowRight className="ml-2 w-6 h-6 group-hover:translate-x-1 transition-transform" />
+            </Link>
+          </div>
+
+          <p className="fh-cta mt-8 text-xs text-nousna-graphite-soft font-light tracking-wide" style={{ opacity: 0, transform: 'translateY(20px)' }}>
+            {copy.trust}
+          </p>
         </div>
 
-        <p className="fh-cta mt-8 text-xs text-nousna-graphite-soft font-light tracking-wide" style={{ opacity: 0, transform: 'translateY(20px)' }}>
-          {copy.trust}
-        </p>
-
-        {copy.visual && (
-          <div className="fh-cta mt-16" style={{ opacity: 0, transform: 'translateY(20px)' }}>
-            {copy.visual}
+        {split && (
+          <div
+            className="fh-cta relative max-h-[440px] md:max-h-[520px] overflow-hidden xl:max-h-none xl:overflow-visible"
+            style={{ opacity: 0, transform: 'translateY(20px)' }}
+          >
+            <div className="xl:w-[135%]">{copy.visual}</div>
+            <div aria-hidden="true" className="xl:hidden absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-nousna-white to-transparent" />
           </div>
         )}
       </div>
