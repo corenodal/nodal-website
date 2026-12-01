@@ -11,10 +11,10 @@ const columns = [
 
 export const UKFooter = ({ showDisclaimer = false }: { showDisclaimer?: boolean }) => (
   <footer className="pt-24 pb-12 px-6 md:px-24 border-t relative z-10 bg-nousna-blue border-white/10">
-    <div className="max-w-7xl mx-auto">
+    <div className="max-w-6xl mx-auto">
       <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
         <div>
-          <img src={NousnaLogo} alt="Nousna" className="h-16 brightness-0 invert mb-6" />
+          <img src={NousnaLogo} alt="Nousna" className="h-16 -ml-[25px] brightness-0 invert mb-6" />
           <p className={`${type.ui} font-light leading-relaxed text-slate-400`}>
             A documentation assistant for independent health practitioners.
           </p>

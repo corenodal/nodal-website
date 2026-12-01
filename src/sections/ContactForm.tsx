@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, type ReactNode } from 'react';
 import emailjs from '@emailjs/browser';
 import gsap from 'gsap';
 import { type } from '../styles/typography';
+import { isUK } from '../config/region';
 import { Send, Loader2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY } from '../config/emailjs';
@@ -149,7 +150,7 @@ export const ContactForm = ({ isLoading = false, copy = usCopy }: { isLoading?: 
       ref={containerRef}
       className="relative min-h-screen flex flex-col justify-center px-6 md:px-24 pt-32 pb-20 z-10"
     >
-      <div className="max-w-7xl mx-auto w-full flex flex-col md:flex-row md:items-start gap-12 md:gap-20">
+      <div className={`${isUK ? 'max-w-6xl' : 'max-w-7xl'} mx-auto w-full flex flex-col md:flex-row md:items-start gap-12 md:gap-20`}>
         {/* Left — Heading & context */}
         <div className="md:sticky md:top-32 md:w-2/5 flex-shrink-0">
           <h1 className={`${type.display} font-semibold tracking-tight leading-[1.02] text-nousna-blue mb-6`}>

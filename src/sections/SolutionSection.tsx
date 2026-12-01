@@ -3,6 +3,7 @@ import { ArrowRight, Mic, FileText, ClipboardCheck, Check, Activity } from 'luci
 import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { type } from '../styles/typography';
+import { isUK } from '../config/region';
 import NousnaIcon from '../assets/nousna-icon.svg';
 
 export type SolutionCopy = {
@@ -180,7 +181,7 @@ export const SolutionSection = ({ copy = usCopy }: { copy?: SolutionCopy }) => {
   return (
     <section
       id="solution"
-      className="py-20 md:py-28 px-6 md:px-20 bg-nousna-white relative z-10"
+      className={`py-20 md:py-28 px-6 ${isUK ? 'md:px-24' : 'md:px-20'} bg-nousna-white relative z-10`}
       ref={sectionRef}
     >
       <div className="max-w-5xl mx-auto">
