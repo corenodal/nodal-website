@@ -111,7 +111,7 @@ export const cookies: LegalDoc = {
     },
     {
       heading: 'Questions',
-      paragraphs: [`Email us at ${ukInfo.email}. If you are unhappy with our answer you can complain to the Information Commissioner’s Office.`],
+      paragraphs: [`Email us at ${ukInfo.email}.`],
     },
   ],
 };
