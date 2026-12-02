@@ -7,6 +7,6 @@ export const ukInfo = {
   ukRepEmail: '[email]',
   transcriptRetention: '[period]',
   endOfEvaluationDays: '[30]',
-  lastUpdated: '[date]',
+  lastUpdated: '1st December 2026',
   publicationDate: '[publication date]',
 };
