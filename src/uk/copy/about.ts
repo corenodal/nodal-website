@@ -7,7 +7,7 @@ export const aboutHero: AboutHeroCopy = {
   accentLine: 2,
   blocks: [
     { label: 'What', text: 'Nousna is intended to transcribe, summarise and draft documentation for a clinician to review and edit.' },
-    { label: 'Who', text: 'Nousna is a product of Nodal, Inc., working with independent health practitioners.' },
+    { label: 'Who', text: 'Nousna is a small team building documentation tools with, and for, clinicians.' },
     { label: 'Where', text: 'Our UK evaluation project is open to independent practices in England, Scotland and Wales.' },
   ],
 };
