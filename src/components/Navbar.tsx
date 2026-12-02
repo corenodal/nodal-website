@@ -57,7 +57,7 @@ export const Navbar = () => {
         </Link>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center space-x-10">
+        <div className={cn('hidden items-center space-x-10', isUK ? 'min-[1100px]:flex' : 'md:flex')}>
           {navLinks.map((link) =>
             link.isRoute ? (
               <Link
@@ -84,7 +84,7 @@ export const Navbar = () => {
 
         {/* Mobile Toggle */}
         <button 
-          className="md:hidden p-2 text-nousna-graphite"
+          className={cn('p-2 text-nousna-graphite', isUK ? 'min-[1100px]:hidden' : 'md:hidden')}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           {isMobileMenuOpen ? <X /> : <Menu />}
@@ -93,7 +93,7 @@ export const Navbar = () => {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 p-6 space-y-4 flex flex-col shadow-xl">
+        <div className={cn(isUK ? 'min-[1100px]:hidden' : 'md:hidden', 'absolute top-full left-0 right-0 bg-white border-b border-slate-200 px-6 md:px-24 py-6 space-y-4 flex flex-col shadow-xl')}>
           {navLinks.map((link) =>
             link.isRoute ? (
               <Link
