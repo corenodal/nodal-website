@@ -155,7 +155,7 @@ export const agreements = [
 
 export const asks: Detail[] = [
   { lead: 'Take the patient’s agreement every session.', rest: 'Agreement given last month does not carry over, and the product requires confirmation each time for that reason.' },
-  { lead: 'Make declining a real option.', rest: 'Patients in a therapeutic relationship find it hard to say no. Offer the alternative explicitly.' },
+  { lead: 'Make declining a real option.', rest: 'Patients in a clinical relationship find it hard to say no. Offer the alternative explicitly.' },
   { lead: 'Review every output before you use it.', rest: 'This is the control that everything else rests on. A draft that reads well is still a draft.' },
   { lead: 'Tell us when it gets things wrong.', rest: 'Particularly if anything about a risk-related disclosure is not carried through accurately. That is the thing we most want to hear about, quickly.' },
   { lead: 'Do not describe it to patients as something that helps with their care.', rest: 'It is a documentation tool. Overstating it creates a claim we neither make nor look to support.' },
