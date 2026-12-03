@@ -34,12 +34,11 @@ export const faqGroups = [
         'Separately from the lawful basis, we ask that recording only ever begins with the patient’s agreement, and the product is built that way. That is about confidentiality and about doing the decent thing. It is not a substitute for your lawful-basis determination, and it should not be described to patients as one.',
       ] },
       { q: 'Where is our data held, and does it leave the UK?', a: [
-        'UK session data is stored and processed in UK infrastructure, and the model endpoint used to draft text is configured to a UK region. The architecture is designed so that access is restricted to personnel located in the United Kingdom.',
-        'We also put an International Data Transfer Agreement and a transfer risk assessment in place, because Nodal, Inc. is a US-incorporated entity and we do not think data residency alone should be relied on to answer the transfer question.',
+        'UK session data is stored and processed in UK infrastructure, and the model endpoint that drafts text is configured to a UK region. Access is designed to be restricted to personnel located in the United Kingdom. As an additional safeguard, we have an International Data Transfer Agreement and a transfer risk assessment in place.',
       ] },
-      { q: 'You’re a US company. What about US legal process, such as the CLOUD Act?', a: [
-        'Nodal, Inc. is subject to US law, and a US company can in principle be required to produce data within its control regardless of where that data is stored. Keeping data in the UK does not by itself place it beyond that reach.',
-        'What we commit to: we do not permit access to UK data from outside the UK and have engineered against it; we will notify you before disclosing anything in response to any order or legal process unless we are legally prohibited from doing so; we will challenge anything that appears unlawful; and we will disclose only the minimum required by law. This risk is assessed openly in our transfer risk assessment, which you can read.',
+      { q: 'Could US legal process, such as the CLOUD Act, reach our data?', a: [
+        'US law can in principle require a provider with a US connection to produce data within its control, regardless of where that data is stored. Keeping data in the UK does not by itself place it beyond that reach, so we treat this as a risk to manage rather than rule out.',
+        'We do not permit access to UK data from outside the UK and have engineered against it. We will notify you before disclosing anything in response to any order or legal process, unless we are legally prohibited from doing so. We will challenge anything that appears unlawful and disclose only the minimum required by law. We assess this risk openly in our transfer risk assessment, which you can read.',
       ] },
       { q: 'Do you use our patients’ data to train AI models?', a: [
         'We don’t use patient data to train Nousna’s AI models, and our contracts with our AI provider(s) prohibit them from doing so.',
@@ -81,12 +80,8 @@ export const faqGroups = [
   {
     title: 'Taking part',
     items: [
-      { q: 'What about patients who are under 18, or who may lack capacity?', a: [
-        'The evaluation and its patient materials are designed around adults. If your practice sees under-18s and they would be in scope, we are unable to include your practice at this time.',
-        'Where a patient may lack capacity to understand what recording involves, please do not record. There is no benefit to the patient that would justify it, and capacity can fluctuate, so it is a judgement to make on the day rather than once at the outset.',
-      ] },
       { q: 'Who is Nousna, and who do we contract with?', a: [
-        'Nousna is a product of Nodal, Inc., a company incorporated in the United States with its principal place of business in Richardson, Texas. The evaluation agreement and the Article 28 processor agreement are with that entity, and our UK representative under Article 27 of the UK GDPR is named in our privacy notice. Both agreements for UK practices are governed by English law and the courts of England and Wales.',
+        'Nousna is an AI clinical assistant for independent health practitioners. UK practices sign the evaluation agreement and the Article 28 processor agreement with Nousna, both governed by English law and the courts of England and Wales. Our UK representative under Article 27 of the UK GDPR is named in our privacy notice.',
       ] },
       { q: 'What does it cost, and what are we committing to?', a: [
         'There is no fee for the evaluation. Taking part is under a short written agreement covering confidentiality, data protection terms and the feedback we are asking for, and there is no obligation to continue when the evaluation period ends. You can stop at any time, for any reason, with no penalty.',
