@@ -28,8 +28,8 @@ export const privacy: LegalDoc = {
     {
       heading: 'Who we are',
       paragraphs: [
-        `Nousna is a product of Nodal, Inc., a company incorporated in the United States, with its principal place of business at ${ukInfo.registeredAddress}, Richardson, Texas, USA. We are the controller for the personal data described in this notice.`,
-        `Our representative in the United Kingdom under Article 27 of the UK GDPR is ${ukInfo.ukRepName}, ${ukInfo.ukRepAddress}, ${ukInfo.ukRepEmail}. You can contact either of us about anything in this notice.`,
+        'Nousna is an AI clinical assistant for independent health practitioners. We are the controller for the personal data described in this notice, except where we process session data on behalf of a practice.',
+        `Our representative in the United Kingdom under Article 27 of the UK GDPR is ${ukInfo.ukRepName}, ${ukInfo.ukRepAddress}, ${ukInfo.ukRepEmail}. You can contact either of us about anything in this notice. To reach us directly, email ${ukInfo.email}.`,
       ],
     },
     {
@@ -54,7 +54,7 @@ export const privacy: LegalDoc = {
       paragraphs: [
         'Information collected through the UK evaluation is stored and processed in the United Kingdom.',
         'Enquiries sent through this site’s contact form are delivered to us by a form service and our email provider, which may process them outside the UK under appropriate safeguards.',
-        'Nodal, Inc. is a US-incorporated entity, so we also maintain an International Data Transfer Agreement and a transfer risk assessment.',
+        'As an additional safeguard, we maintain an International Data Transfer Agreement and a transfer risk assessment.',
       ],
     },
     {
