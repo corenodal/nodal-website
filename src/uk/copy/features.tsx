@@ -91,6 +91,5 @@ export const featuresData: SplitListCopy = {
     { icon: Trash2, label: 'Audio deleted once the note is drafted' },
     { icon: Ban, label: 'Patient data is not used to train Nousna’s AI models' },
   ],
-  note: 'We describe our technical arrangements rather than offer an assurance of outcome.',
   link: { label: 'See what taking part involves', to: '/for-uk-users' },
 };
