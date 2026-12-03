@@ -1,9 +1,8 @@
 // Values still to be confirmed by the UK compliance lead. Replace here only.
 export const ukInfo = {
   email: 'team@nousna.co.uk',
-  ukRepName: '[full legal name]',
-  ukRepAddress: '[UK address]',
-  ukRepEmail: '[email]',
+  ukRepName: 'Dr. Adhiraj Joglekar',
+  ukRepEmail: 'adhirajjoglekar@gmail.com',
   transcriptRetention: '30 days',
   endOfEvaluationDays: '[30]',
   lastUpdated: '1st December 2026',
