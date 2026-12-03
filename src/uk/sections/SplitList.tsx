@@ -7,7 +7,7 @@ export type SplitListCopy = {
   heading: string;
   lead: string;
   items: { icon: LucideIcon; label: string }[];
-  note: string;
+  note?: string;
   link: { label: string; to: string };
 };
 
@@ -17,7 +17,7 @@ export const SplitList = ({ copy }: { copy: SplitListCopy }) => (
       <div className="lg:order-2">
         <h2 className={`${type.heading} font-semibold text-nousna-blue leading-tight mb-5`}>{copy.heading}</h2>
         <p className={`${type.body} text-nousna-graphite font-light leading-relaxed mb-8 max-w-xl`}>{copy.lead}</p>
-        <p className={`${type.content} text-nousna-graphite mb-3`}>{copy.note}</p>
+        {copy.note && <p className={`${type.content} text-nousna-graphite mb-3`}>{copy.note}</p>}
         <Link
           to={copy.link.to}
           className={`inline-flex items-center gap-2 text-nousna-green font-semibold ${type.body} hover:gap-3 transition-all`}
