@@ -1,7 +1,6 @@
 // Values still to be confirmed by the UK compliance lead. Replace here only.
 export const ukInfo = {
   email: 'team@nousna.co.uk',
-  registeredAddress: '[full registered address]',
   ukRepName: '[full legal name]',
   ukRepAddress: '[UK address]',
   ukRepEmail: '[email]',
