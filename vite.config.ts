@@ -8,7 +8,7 @@ const ukHtml: Plugin = {
       .replace('<html lang="en">', '<html lang="en-GB">')
       .replace(
         /<title>.*<\/title>/,
-        '<title>Nousna | Documentation assistant for mental-health clinicians</title>\n    <meta name="description" content="Nousna is designed to transcribe a session, summarise what was discussed and draft notes, letters and summaries for clinicians to review. An evaluation project with independent practices in Great Britain." />',
+        '<title>Nousna | Documentation assistant for healthcare practitioners</title>\n    <meta name="description" content="Nousna is designed to transcribe a session, summarise what was discussed and draft notes, letters and summaries for clinicians to review. An evaluation project with independent practices in Great Britain." />',
       ),
 }
 
