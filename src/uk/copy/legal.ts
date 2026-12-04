@@ -29,7 +29,7 @@ export const privacy: LegalDoc = {
       heading: 'Who we are',
       paragraphs: [
         'Nousna is an AI clinical assistant for independent health practitioners. We are the controller for the personal data described in this notice, except where we process session data on behalf of a practice.',
-        `Our representative in the United Kingdom under Article 27 of the UK GDPR is ${ukInfo.ukRepName}, ${ukInfo.ukRepAddress}, ${ukInfo.ukRepEmail}. You can contact either of us about anything in this notice. To reach us directly, email ${ukInfo.email}.`,
+        `Our representative in the United Kingdom under Article 27 of the UK GDPR is ${ukInfo.ukRepName}, ${ukInfo.ukRepEmail}. You can contact either of us about anything in this notice. To reach us directly, email ${ukInfo.email}.`,
       ],
     },
     {
@@ -126,10 +126,10 @@ export const subProcessors: LegalDoc = {
       table: {
         head: ['Sub-processor', 'What it does', 'Location', 'Data it can reach'],
         rows: [
-          ['[Cloud infrastructure provider]', 'Hosting, storage and compute', 'United Kingdom [region]', 'All patient and clinician data, at rest and in processing'],
+          ['[Cloud infrastructure provider]', 'Hosting, storage and compute', 'United Kingdom', 'All patient and clinician data, at rest and in processing'],
           ['[AI model provider]', 'Text generation for summarisation and drafting', 'United Kingdom region endpoint', 'Session transcript and clinician-supplied documents, in flight. Contractually prohibited from retaining it or training on it'],
           ['[UK systems administration]', 'Administration of the evaluation systems', 'United Kingdom', 'Potentially all UK patient data, under confidentiality obligations'],
-          ['[Email / notification provider]', 'Service and account notifications', '[Region]', 'Clinician contact details only. Never patient content'],
+          ['[Email / notification provider]', 'Service and account notifications', 'United States', 'Clinician contact details only. Never patient content'],
         ],
       },
       paragraphs: [`Last updated ${ukInfo.lastUpdated}. If you are a participating practice and want the underlying contractual terms, the regions in detail, or evidence of the no-retention configuration at the model layer, email ${ukInfo.email} and we will share them under the confidentiality agreement.`],
